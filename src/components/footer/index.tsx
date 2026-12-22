@@ -273,6 +273,14 @@ const Footer: React.FC = () => {
           >
             {siteConfig.supportedBy.name}
           </Link>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-restoredradiancefoundation.org#manage-this-site"
+            rel="noopener"
+            className="underline text-[#CFC5B2] hover:text-[#CFC5B2] transition-colors"
+          >
+            Manage this site
+          </a>
           {siteConfig.parentOrg && (
             <>
               {' | A project of '}
